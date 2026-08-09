@@ -1,15 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="./css/style.css">
-</head>
-<body>
-    
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <section class="tasks">
+      <div class="container">
+        <h1 class="task-title">Task Notes</h1>
+        <form action="" class="task-form" data-form="">
+            <input type="text" name="taskTitle" class="task-input" placeholder="Enter your task">
+            <textarea name="taskDescription" class="task-description" placeholder="Description"></textarea>
+        </form>
+        <div class="task-block" data-task-block="">
 
+        </div>
+      </div>
+    </section>
 
-    <script src="./js/index.js" type="module"></script>
-</body>
+    <script src="./js/app.js" type="module"></script>
+  </body>
 </html>
